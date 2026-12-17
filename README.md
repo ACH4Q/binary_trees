@@ -1,24 +1,22 @@
-        # binary_trees
+# binary_trees
 
-        Binary trees algorithms in C (ALX)
+Binary trees (ALX)
 
-        **Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
-        **Program / context:** ALX Software Engineering  
-        **Default branch:** `master`
+**Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
+**Context:** 1337 / ALX / personal lab work
 
-        ## Overview
+## Overview
 
-        This repository contains coursework and practice code published for learning and portfolio purposes. It is part of Achaq Mohammed Amine's public GitHub history covering software engineering, systems, and security-related projects.
+Implementation and traversal algorithms for binary trees.
 
 ## Highlights
 
-- Node creation, traversal, and measurement helpers
-- BST / heap / AVL-related exercises as included in the file set
-- Standard ALX binary_trees task numbering
+- Coursework / lab code for learning and portfolio
+- Organized by exercise folders where applicable
 
-        ## Repository layout
+## Repository layout
 
-        - `0-binary_tree_node.c`
+- `0-binary_tree_node.c`
 - `1-binary_tree_insert_left.c`
 - `10-binary_tree_depth.c`
 - `100-binary_trees_ancestor.c`
@@ -38,36 +36,17 @@
 - `123-avl_remove.c`
 - `124-sorted_array_to_avl.c`
 - `125-O`
-- `130-binary_tree_is_heap.c`
-- `131-heap_insert.c`
-- `132-array_to_heap.c`
-- `133-heap_extract.c`
-- `134-heap_to_sorted_array.c`
-- `135-O`
-- `2-binary_tree_insert_right.c`
-- `3-binary_tree_delete.c`
-- `4-binary_tree_is_leaf.c`
-- `5-binary_tree_is_root.c`
-- `6-binary_tree_preorder.c`
-- `7-binary_tree_inorder.c`
-- `8-binary_tree_postorder.c`
-- `9-binary_tree_height.c`
-- `README.md`
-- `binary_tree_print.c`
-- `binary_trees.h`
-- `tests/`
+- …and more
 
 ## Build / run
 
-See source files and any Makefiles in project subfolders.
+See the nearest `Makefile`, scripts, or subject notes inside each folder.
 
-> Exact targets depend on each exercise folder. Prefer the nearest `Makefile` or subject PDF when available.
+## Notes
 
-        ## Notes
+- Prefer the subject PDF or local `Makefile` when instructions differ by folder.
+- Early commits may be student-era — this README is the current entry point.
 
-        - Some directories are standalone exercises; open the folder you care about first.
-        - Commit history may include early student work — the README is the current professional entry point.
+## License
 
-        ## License
-
-        Educational / portfolio use unless a LICENSE file is present in the repository.
+Educational / portfolio use unless a `LICENSE` file is present.
